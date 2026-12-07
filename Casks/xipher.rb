@@ -6,25 +6,25 @@ cask "xipher" do
     end
   end
 
-  version "1.33.0"
+  version "1.33.1"
 
   on_macos do
     on_arm do
-      sha256 "f53d8107e562740fce65a09bd1b2fdc556412ba583c95a95905366e2ff7a9b94"
+      sha256 "ca489549d56a8bd5a7cd56f0d36376fb02db182df759c329ec1a4b02fba79c67"
       url "https://github.com/shibme/xipher/releases/download/v#{version}/xipher_darwin_arm64.zip"
     end
     on_intel do
-      sha256 "a9cd08228f4662584f5c75626efc233db05e576974d8d8596167afa7c1abf16d"
+      sha256 "04bfe3682166f7412b407b409c0512476d0750999f2f6b35f7ff513382652027"
       url "https://github.com/shibme/xipher/releases/download/v#{version}/xipher_darwin_amd64.zip"
     end
   end
   on_linux do
     on_arm do
-      sha256 "3741d8206b59e8eb7842f02ca06ac9e535d2cb3e6daa8ac21a67b03204ca6e8e"
+      sha256 "a47e76d73e7d4efa27058132df3cacd7b819eb72db2e64bee16c7253a9eca5fb"
       url "https://github.com/shibme/xipher/releases/download/v#{version}/xipher_linux_arm64.zip"
     end
     on_intel do
-      sha256 "a6c146bd8757292304e78f1f790fc263037e5cde38da70591b9d0b548f05445c"
+      sha256 "e72e441fde071777a903694574edbd5dd895724a6934773ca785fcb5ac761993"
       url "https://github.com/shibme/xipher/releases/download/v#{version}/xipher_linux_amd64.zip"
     end
   end
