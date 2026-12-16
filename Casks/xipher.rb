@@ -1,7 +1,7 @@
 cask "xipher" do
-  version "1.34.0"
-  sha256 arm:   "3adf56dce8701f5eb7175778b537b099af5f41ae109886c028f5cab5789969ed",
-         intel: "f83729100526da837bf27ac41e252c8634e26e4474a5545447f97c22a5b48f7b"
+  version "1.34.1"
+  sha256 arm:   "1b89274dd6bbce617e878f8cae77f1dd625f93c917ee7e39805a7995e1a784a3",
+         intel: "b964206628bd6d5218523b0676a4e07c7dac787bf54aeb28f700b02968d2ada8"
   arch arm: "arm64", intel: "amd64"
   url "https://github.com/shibme/xipher/releases/download/v#{version}/xipher_darwin_#{arch}.zip"
   name "Xipher"
